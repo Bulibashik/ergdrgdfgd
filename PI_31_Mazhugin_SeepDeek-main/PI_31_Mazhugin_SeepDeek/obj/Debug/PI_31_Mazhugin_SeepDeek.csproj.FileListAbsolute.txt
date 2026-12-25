@@ -1,0 +1,12 @@
+Z:\Neuro\PI_31_Mazhugin_SeepDeek-main\PI_31_Mazhugin_SeepDeek\bin\Debug\train.txt
+Z:\Neuro\PI_31_Mazhugin_SeepDeek-main\PI_31_Mazhugin_SeepDeek\bin\Debug\test.txt
+Z:\Neuro\PI_31_Mazhugin_SeepDeek-main\PI_31_Mazhugin_SeepDeek\bin\Debug\PI_31_Mazhugin_SeepDeek.exe.config
+Z:\Neuro\PI_31_Mazhugin_SeepDeek-main\PI_31_Mazhugin_SeepDeek\bin\Debug\PI_31_Mazhugin_SeepDeek.exe
+Z:\Neuro\PI_31_Mazhugin_SeepDeek-main\PI_31_Mazhugin_SeepDeek\bin\Debug\PI_31_Mazhugin_SeepDeek.pdb
+Z:\Neuro\PI_31_Mazhugin_SeepDeek-main\PI_31_Mazhugin_SeepDeek\obj\Debug\PI_31_Mazhugin_SeepDeek.csproj.AssemblyReference.cache
+Z:\Neuro\PI_31_Mazhugin_SeepDeek-main\PI_31_Mazhugin_SeepDeek\obj\Debug\PI_31_Mazhugin_SeepDeek.FormMain.resources
+Z:\Neuro\PI_31_Mazhugin_SeepDeek-main\PI_31_Mazhugin_SeepDeek\obj\Debug\PI_31_Mazhugin_SeepDeek.Properties.Resources.resources
+Z:\Neuro\PI_31_Mazhugin_SeepDeek-main\PI_31_Mazhugin_SeepDeek\obj\Debug\PI_31_Mazhugin_SeepDeek.csproj.GenerateResource.cache
+Z:\Neuro\PI_31_Mazhugin_SeepDeek-main\PI_31_Mazhugin_SeepDeek\obj\Debug\PI_31_Mazhugin_SeepDeek.csproj.CoreCompileInputs.cache
+Z:\Neuro\PI_31_Mazhugin_SeepDeek-main\PI_31_Mazhugin_SeepDeek\obj\Debug\PI_31_Mazhugin_SeepDeek.exe
+Z:\Neuro\PI_31_Mazhugin_SeepDeek-main\PI_31_Mazhugin_SeepDeek\obj\Debug\PI_31_Mazhugin_SeepDeek.pdb
